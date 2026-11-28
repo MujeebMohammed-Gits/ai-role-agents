@@ -24,7 +24,6 @@ Built by **Mujeeb Mohammed** • [Try the Live Platform](https://ai-role-agents.
 
 <div align="center">
 
-![AI Role Agents Portal — All 12 Specialist Agents & Live Response])
 
 <br/><br/>
 <img width="959" height="538" alt="portal-snapshot" src="https://github.com/user-attachments/assets/52746a17-f3ce-4430-be2e-4d6c86378016" />
@@ -34,7 +33,11 @@ Built by **Mujeeb Mohammed** • [Try the Live Platform](https://ai-role-agents.
 ---
 
 
-https://github.com/user-attachments/assets/6ac67311-e042-42a2-a481-bd6be0f9db90
+
+
+https://github.com/user-attachments/assets/06c13ab8-8552-4b2b-aa0e-84ea809ea459
+
+
 
 
 
@@ -63,16 +66,6 @@ https://github.com/user-attachments/assets/6ac67311-e042-42a2-a481-bd6be0f9db90
 
 <br />
 
-<div align="center">
-
-| Chapter | Time | Scene |
-|:--------|-----:|:------|
-| Scene 1 — Portal Overview & 12 Specialist Role Agents | 0:00 | Light Studio gallery, top-bar controls |
-| Scene 2 — Enterprise Agile Coach: end-to-end workflow | 0:19 | Healthcare Digital Transformation pilot, SSE streaming, Trace Events & Live Log |
-| Scene 3 — Mermaid diagrams & Eval 90+ guardrails | 0:37 | Zoom controls, quality badge, Context drawer, official videos |
-| Scene 4 — Vector PDF export & session protection | 0:53 | Download PDF export, save-before-switch confirmation |
-
-</div>
 
 The narrated walkthrough tours the live AI Role Agents portal — the 12 Specialist Role Agents gallery, the top-bar **Download PDF**, **Live Log**, and **Trace Events** drawers — and runs an end-to-end workflow using the **Enterprise Agile Coach** agent. It captures real-time SSE token streaming, multi-source RAG context retrieval, interactive Mermaid workflow-diagram zooming, the `Eval 90+ (valid)` quality badge, and a branded vector PDF export.
 
