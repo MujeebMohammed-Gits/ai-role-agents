@@ -1,4 +1,3 @@
-
 ﻿<div align="center">
 
 # AI Role Agents
@@ -17,57 +16,6 @@
 Built by **Mujeeb Mohammed** • [Try the Live Platform](https://ai-role-agents.vercel.app) • [GitHub Repository](https://github.com)
 
 </div>
-
----
-
-## Portal Preview & End-to-End Walkthrough
-
-<div align="center">
-
-
-<br/><br/>
-<img width="959" height="538" alt="portal-snapshot" src="https://github.com/user-attachments/assets/52746a17-f3ce-4430-be2e-4d6c86378016" />
-
-
-<br/><br/>
----
-
-
-
-
-https://github.com/user-attachments/assets/06c13ab8-8552-4b2b-aa0e-84ea809ea459
-
-
-
-
-
-
-<!--
-  assets/ is listed in .gitignore and is NOT committed to GitHub.
-  To render these files inline on GitHub, drag and drop
-  portal-snapshot.png and ai-role-agents-Coach-journey.mp4 into GitHub's
-  web editor for README.md. GitHub replaces the local paths with
-  https://github.com/user-attachments/assets/... CDN links, so both
-  the snapshot and the walkthrough video render inline without
-  committing assets/ to the repository.
--->
-
-<br/>
-
-<a href="assets/ai-role-agents-Coach-journey.mp4">
-  <img src="assets/portal-snapshot.png" alt="AI Role Agents — End-to-End Walkthrough Preview" width="460" />
-</a>
-
-<p><b>Watch the full AI-narrated walkthrough:</b>
-  <a href="assets/ai-role-agents-Coach-journey.mp4">ai-role-agents-Coach-journey.mp4</a> (≈1 min 12 s, edge-tts voiceover)
-</p>
-
-</div>
-
-<br />
-
-
-The narrated walkthrough tours the live AI Role Agents portal — the 12 Specialist Role Agents gallery, the top-bar **Download PDF**, **Live Log**, and **Trace Events** drawers — and runs an end-to-end workflow using the **Enterprise Agile Coach** agent. It captures real-time SSE token streaming, multi-source RAG context retrieval, interactive Mermaid workflow-diagram zooming, the `Eval 90+ (valid)` quality badge, and a branded vector PDF export.
 
 ---
 
@@ -130,6 +78,42 @@ ai-role-agents/
 ├── start.sh                    # Container startup hydration script
 └── README.md
 ```
+
+---
+
+## Portal Preview & End-to-End Walkthrough
+
+<div align="center">
+
+<br/><br/>
+<img width="959" height="538" alt="portal-snapshot" src="https://github.com/user-attachments/assets/52746a17-f3ce-4430-be2e-4d6c86378016" />
+
+<br/><br/>
+---
+
+<p><b>Watch the full AI-narrated walkthrough:</b>
+  <a href="assets/ai-role-agents-Coach-journey.mp4">ai-role-agents-Coach-journey.mp4</a> 
+</p>
+
+https://github.com/user-attachments/assets/06c13ab8-8552-4b2b-aa0e-84ea809ea459
+
+<!--
+  assets/ is listed in .gitignore and is NOT committed to GitHub.
+  To render these files inline on GitHub, drag and drop
+  portal-snapshot.png and ai-role-agents-Coach-journey.mp4 into GitHub's
+  web editor for README.md. GitHub replaces the local paths with
+  https://github.com/user-attachments/assets/... CDN links, so both
+  the snapshot and the walkthrough video render inline without
+  committing assets/ to the repository.
+-->
+
+<br/>
+
+</div>
+
+<br />
+
+The narrated walkthrough tours the live AI Role Agents portal — the 12 Specialist Role Agents gallery, the top-bar **Download PDF**, **Live Log**, and **Trace Events** drawers — and runs an end-to-end workflow using the **Enterprise Agile Coach** agent. It captures real-time SSE token streaming, multi-source RAG context retrieval, interactive Mermaid workflow-diagram zooming, the `Eval 90+ (valid)` quality badge, and a branded vector PDF export.
 
 ---
 
