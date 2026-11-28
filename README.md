@@ -1,4 +1,4 @@
-![Uploading portal-snapshot.png…]()
+
 ﻿<div align="center">
 
 # AI Role Agents
@@ -25,6 +25,10 @@ Built by **Mujeeb Mohammed** • [Try the Live Platform](https://ai-role-agents.
 <div align="center">
 
 ![AI Role Agents Portal — All 12 Specialist Agents & Live Response])
+
+<br/><br/>
+<img width="959" height="538" alt="portal-snapshot" src="https://github.com/user-attachments/assets/52746a17-f3ce-4430-be2e-4d6c86378016" />
+
 
 <br/><br/>
 ---
