@@ -1,3 +1,4 @@
+![Uploading portal-snapshot.png…]()
 ﻿<div align="center">
 
 # AI Role Agents
@@ -23,9 +24,16 @@ Built by **Mujeeb Mohammed** • [Try the Live Platform](https://ai-role-agents.
 
 <div align="center">
 
-![AI Role Agents Portal — All 12 Specialist Agents & Live Response](assets/portal-snapshot.png)
+![AI Role Agents Portal — All 12 Specialist Agents & Live Response])
 
 <br/><br/>
+---
+
+
+https://github.com/user-attachments/assets/6ac67311-e042-42a2-a481-bd6be0f9db90
+
+
+
 
 <!--
   assets/ is listed in .gitignore and is NOT committed to GitHub.
@@ -62,7 +70,7 @@ Built by **Mujeeb Mohammed** • [Try the Live Platform](https://ai-role-agents.
 
 </div>
 
-The narrated walkthrough tours the live AI Role Agents portal — the 12 Specialist Role Agents gallery, the top-bar **Download PDF**, **Live Log**, and **Trace Events** drawers — and runs an end-to-end workflow using the **Enterprise Agile Coach** agent with the prompt "Design a 2-week Healthcare Digital Transformation pilot sprint plan with workflows and metrics". It captures real-time SSE token streaming, multi-source RAG context retrieval, interactive Mermaid workflow-diagram zooming, the `Eval 90+ (valid)` quality badge, and a branded vector PDF export.
+The narrated walkthrough tours the live AI Role Agents portal — the 12 Specialist Role Agents gallery, the top-bar **Download PDF**, **Live Log**, and **Trace Events** drawers — and runs an end-to-end workflow using the **Enterprise Agile Coach** agent. It captures real-time SSE token streaming, multi-source RAG context retrieval, interactive Mermaid workflow-diagram zooming, the `Eval 90+ (valid)` quality badge, and a branded vector PDF export.
 
 ---
 
