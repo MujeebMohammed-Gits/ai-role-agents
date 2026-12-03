@@ -6,7 +6,7 @@
 
 <br/>
 
-[![Live App](https://img.shields.io/badge/live%20demo-vercel-black?logo=vercel)](https://ai-role-agents.vercel.app)
+[![Live App](https://img.shields.io/badge/live%20app-vercel-black?logo=vercel)](https://ai-role-agents.vercel.app)
 [![Backend API](https://img.shields.io/badge/backend-FastAPI-009688)](https://onrender.com)
 [![Vector DB](https://img.shields.io/badge/vector%20DB-Qdrant-252945)](https://qdrant.io)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)]
